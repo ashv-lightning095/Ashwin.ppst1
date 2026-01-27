@@ -1,0 +1,25 @@
+
+Grading system 
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int grades;
+    cout << " Enter your percentage: " ;
+    cin >> grades;
+
+    if(grades>90 && grades<=100){
+        cout << "A";
+    } else if(grades>80 && grades <=90){
+        cout << "B";
+    } else if(grades>70 && grades <=80){
+        cout << " C ";
+    } else {
+        cout << "FAIL";
+    }
+
+    return 0;
+
+}
