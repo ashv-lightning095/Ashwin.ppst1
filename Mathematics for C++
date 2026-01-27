@@ -1,0 +1,51 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    float length, breadth, side, radius, height;
+    const float PI = 3.14159;
+
+    // Perimeter of Rectangle
+    cout << "Enter length and breadth of rectangle: ";
+    cin >> length >> breadth;
+    cout << "Perimeter of Rectangle = "
+         << 2 * (length + breadth) << endl;
+
+    // Area of Square
+    cout << "\nEnter side of square: ";
+    cin >> side;
+    cout << "Area of Square = "
+         << side * side << endl;
+
+    // Area of Rectangle
+    cout << "\nEnter length and breadth of rectangle: ";
+    cin >> length >> breadth;
+    cout << "Area of Rectangle = "
+         << length * breadth << endl;
+
+    // Area of Circle
+    cout << "\nEnter radius of circle: ";
+    cin >> radius;
+    cout << "Area of Circle = "
+         << PI * radius * radius << endl;
+
+    // Area of Sphere
+    cout << "\nEnter radius of sphere: ";
+    cin >> radius;
+    cout << "Area of Sphere = "
+         << 4 * PI * radius * radius << endl;
+
+    // Volume of Sphere
+    cout << "\nEnter radius of sphere: ";
+    cin >> radius;
+    cout << "Volume of Sphere = "
+         << (4.0/3.0) * PI * radius * radius * radius << endl;
+
+    // Volume of Cylinder
+    cout << "\nEnter radius and height of cylinder: ";
+    cin >> radius >> height;
+    cout << "Volume of Cylinder = "
+         << PI * radius * radius * height << endl;
+
+    return 0;
+}
