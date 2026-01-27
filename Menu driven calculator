@@ -1,1 +1,60 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, choice;
+
+    cout << "Enter two numbers: ";
+    cin >> a >> b;
+
+    cout << "\n--- MENU ---\n";         // bring us to the ay bock of code in the funct
+    cout << "1. Addition\n";
+    cout << "2. Subtraction\n";
+    cout << "3. Multiplication\n";
+    cout << "4. Division\n";
+    cout << "Enter your choice: ";
+    cin >> choice;
+
+    switch (choice) {             // expression can be int or char 
+        case 1:
+            cout << "Result = " << a + b;
+            break;               //  elsewhere it will continue 
+
+        case 2:
+            cout << "Result = " << a - b;
+            break;
+
+        case 3:
+            cout << "Result = " << a * b;
+            break;
+
+        case 4:
+            if (b != 0)
+                cout << "Result = " << (float)a / b;
+            else
+                cout << "Division by zero not allowed";
+            break;
+
+        default:
+            cout << "Invalid choice";
+    }
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
