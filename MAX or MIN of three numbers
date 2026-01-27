@@ -1,0 +1,21 @@
+// max min from three nums 
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+    cin >> a >> b >> c;
+
+    int maxVal = a;
+    if (b > maxVal) maxVal = b;
+    if (c > maxVal) maxVal = c;
+
+    int minVal = a;
+    if (b < minVal) minVal = b;
+    if (c < minVal) minVal = c;
+
+    cout << "Max = " << maxVal << endl;
+    cout << "Min = " << minVal << endl;
+
+    return 0;
+}
